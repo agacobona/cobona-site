@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linki – COBONA</title>
+    <meta name="description" content="COBONA – dobrostan przez taniec i ruch. Zapisy na zajęcia w Warszawie, Rok w lesie i newsletter.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; margin: 0; }
+        body { font-family: 'Montserrat', system-ui, sans-serif; background: #F7F4EF; color: #522d21; line-height: 1.45; }
+        .photo { display: block; width: 100%; height: 210px; object-fit: cover; object-position: 50% 72%; }
+        main { max-width: 480px; margin: 0 auto; padding: 32px 20px 48px; }
+        .logo { display: block; width: 210px; margin: 0 auto 14px; }
+        .lead { text-align: center; font-weight: 500; }
+        h2 { color: #31572C; font-size: 18px; font-weight: 600; margin: 34px 0 12px; }
+        h2::after { content: ""; display: block; width: 36px; height: 3px; border-radius: 3px; background: #f97066; margin-top: 6px; }
+        .link { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 15px 20px; margin-bottom: 12px; border-radius: 16px; border: 1.5px solid #31572C; color: #31572C; text-decoration: none; }
+        .link strong { display: block; font-weight: 600; font-size: 17px; }
+        .link small { display: block; font-size: 14px; color: #522d21; }
+        .link::after { content: "→"; font-size: 20px; }
+        .full { background: #31572C; color: #fff; }
+        .full small { color: #fff; }
+        .link:hover { box-shadow: 0 0 0 1.5px #31572C; }
+        a:focus-visible { outline: 3px solid #f97066; outline-offset: 3px; }
+        footer { text-align: center; margin-top: 30px; font-size: 15px; }
+        footer a { display: inline-block; padding: 10px; color: #31572C; font-weight: 500; text-underline-offset: 4px; }
+        @media (min-width: 700px) { .photo { height: 300px; } }
+    </style>
+</head>
+<body>
+    <img class="photo" src="../images/hero-las-2026.jpg" alt="Osoba w jasnym stroju stoi boso na leśnej ścieżce">
+    <main>
+        <h1><img class="logo" src="../images/cobona-logo.png" alt="COBONA"></h1>
+        <p class="lead">Dobrostan przez taniec i&nbsp;ruch</p>
+
+        <h2>Zapisy na cotygodniowe zajęcia</h2>
+        <a class="link full" href="https://www.strefazajec.pl/course/view/id/94364"><span><strong>Praga Północ</strong><small>wtorki 18:45–20:15, tylko dla kobiet</small></span></a>
+        <a class="link full" href="https://www.strefazajec.pl/course/view/id/92722"><span><strong>Żoliborz</strong><small>środy 18:15–19:45, dla wszystkich</small></span></a>
+        <a class="link full" href="https://www.strefazajec.pl/course/view/id/89147"><span><strong>Śródmieście</strong><small>piątki 17:15–18:45, dla wszystkich</small></span></a>
+
+        <h2>Więcej COBONA</h2>
+        <a class="link" href="https://forms.gle/urt8979hTdtUEAwc8"><span><strong>Rok w lesie</strong><small>bezpłatny cykl raz w miesiącu, Wawer</small></span></a>
+        <a class="link" href="../#newsletter"><span><strong>Newsletter</strong><small>taneczno-ruchowe polecajki</small></span></a>
+        <a class="link" href="../"><span><strong>Strona COBONA</strong><small>o zajęciach i o mnie</small></span></a>
+
+        <footer><a href="https://www.instagram.com/aga.cobona/">Instagram</a> <a href="https://www.facebook.com/aga.cobona">Facebook</a></footer>
+    </main>
+</body>
+</html>
