@@ -170,27 +170,29 @@
                 <a href="#" class="hover:opacity-80 transition-opacity">
                     <img src="images/cobona-logo.png" alt="Cobona" class="h-8 brightness-0 invert">
                 </a>
-                <div class="hidden md:flex items-center gap-8">
+                <div class="hidden lg:flex items-center gap-8">
                     <a href="#events" class="text-white/90 hover:text-white transition-colors text-sm tracking-wide">Wydarzenia</a>
                     <a href="/kalendarz/" id="navAdvent" class="hidden text-white/90 hover:text-white transition-colors text-sm tracking-wide">Kalendarz adwentowy</a>
                     <a href="#about" class="text-white/90 hover:text-white transition-colors text-sm tracking-wide">O COBONA</a>
                     <a href="#me" class="text-white/90 hover:text-white transition-colors text-sm tracking-wide">O mnie</a>
+                    <a href="#newsletter" class="text-white/90 hover:text-white transition-colors text-sm tracking-wide">Newsletter</a>
                     <a href="#contact" class="text-white/90 hover:text-white transition-colors text-sm tracking-wide">Kontakt</a>
                 </div>
                 <!-- Telefon: przycisk z trzema kreskami -->
-                <button type="button" id="menuBtn" class="md:hidden -mr-2 p-2 text-white" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
+                <button type="button" id="menuBtn" class="lg:hidden -mr-2 p-2 text-white" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
                     <svg id="menuIconOpen" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
                     <svg id="menuIconClose" class="w-7 h-7 hidden" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
                 </button>
             </div>
         </nav>
         <!-- Telefon: rozwijane menu -->
-        <div id="mobileMenu" class="hidden md:hidden bg-forest-950/95 backdrop-blur-md shadow-lg">
+        <div id="mobileMenu" class="hidden lg:hidden bg-forest-950/95 backdrop-blur-md shadow-lg">
             <div class="px-6 pb-6 pt-2 flex flex-col">
                 <a href="#events" class="mobile-link py-3 text-white text-lg border-b border-white/10">Wydarzenia</a>
                 <a href="/kalendarz/" id="menuAdvent" class="mobile-link hidden py-3 text-white text-lg border-b border-white/10">Kalendarz adwentowy</a>
                 <a href="#about" class="mobile-link py-3 text-white text-lg border-b border-white/10">O COBONA</a>
                 <a href="#me" class="mobile-link py-3 text-white text-lg border-b border-white/10">O mnie</a>
+                <a href="#newsletter" class="mobile-link py-3 text-white text-lg border-b border-white/10">Newsletter</a>
                 <a href="#contact" class="mobile-link py-3 text-white text-lg">Kontakt</a>
             </div>
         </div>
@@ -498,6 +500,45 @@
         </div>
     </section>
 
+    <!-- Newsletter Section -->
+    <section id="newsletter" class="py-20 md:py-28 bg-brand-offwhite">
+        <div class="max-w-2xl mx-auto px-6 text-center reveal">
+            <span class="inline-block text-brand-green text-sm font-medium tracking-widest uppercase mb-4">Newsletter</span>
+            <h2 class="font-display text-3xl md:text-5xl font-semibold text-brand-green mb-5">Taneczno-ruchowe polecajki COBONA</h2>
+            <div class="w-16 h-1 bg-brand-coral rounded-full mx-auto mb-6"></div>
+            <p class="text-lg text-brand-brown leading-relaxed mb-10">
+                Co jakiś czas (zwykle raz w&nbsp;tygodniu) wyślę Ci maila z&nbsp;polecajkami: warsztaty, wydarzenia, spektakle i&nbsp;wyjazdy, a&nbsp;w&nbsp;nich taniec, ruch, dobrostan i&nbsp;natura. Może właśnie tam się spotkamy?
+            </p>
+            <form id="newsletterForm" action="https://assets.mailerlite.com/jsonp/2758488/forms/208201172269401701/subscribe" method="post" class="text-left space-y-5">
+                <div class="grid sm:grid-cols-2 gap-5">
+                    <div>
+                        <label for="nlName" class="block text-sm font-medium text-brand-brown mb-2">Imię</label>
+                        <input id="nlName" name="fields[name]" type="text" autocomplete="given-name" class="w-full rounded-full border border-brand-green/40 bg-white px-6 py-3.5 text-brand-brown focus:outline-none focus:ring-2 focus:ring-brand-green">
+                    </div>
+                    <div>
+                        <label for="nlEmail" class="block text-sm font-medium text-brand-brown mb-2">E-mail</label>
+                        <input id="nlEmail" name="fields[email]" type="email" required autocomplete="email" class="w-full rounded-full border border-brand-green/40 bg-white px-6 py-3.5 text-brand-brown focus:outline-none focus:ring-2 focus:ring-brand-green">
+                    </div>
+                </div>
+                <label class="flex items-start gap-3 text-sm text-brand-brown leading-relaxed cursor-pointer">
+                    <input type="checkbox" required class="mt-1 w-5 h-5 shrink-0 accent-brand-green">
+                    <span>Chcę dostawać newsletter COBONA i zgadzam się, aby Agnieszka Gwadera używała w tym celu mojego adresu e-mail i imienia. Zgodę mogę wycofać w każdej chwili, klikając link w stopce maila.</span>
+                </label>
+                <p class="text-sm text-brand-brown leading-relaxed pl-8">Dane administruje Agnieszka Gwadera – Polqui. Zobacz, <a href="prywatnosc/" target="_blank" class="text-brand-green font-medium underline">jak dbam o&nbsp;Twoje dane</a> i&nbsp;jakie masz prawa.</p>
+                <div class="text-center pt-3">
+                    <button type="submit" class="bg-brand-green hover:bg-forest-950 text-white px-10 py-4 rounded-full text-lg font-medium transition-all duration-300 shadow-lg shadow-brand-green/30 disabled:opacity-60">Zapisz się</button>
+                </div>
+                <p id="newsletterError" role="alert" class="hidden text-center text-brand-brown font-medium"></p>
+                <input type="hidden" name="ml-submit" value="1">
+                <input type="hidden" name="anticsrf" value="true">
+            </form>
+            <div id="newsletterThanks" role="status" tabindex="-1" class="hidden focus:outline-none text-brand-brown text-lg leading-relaxed">
+                <p class="text-2xl font-semibold text-brand-green mb-3">Jeszcze jeden krok</p>
+                <p>Zajrzyj do swojej skrzynki i kliknij zielony przycisk „Potwierdź swój adres e-mail”. Dopiero wtedy zapis będzie gotowy. Jeśli nie widzisz maila, sprawdź folder „Spam” lub „Oferty”.</p>
+            </div>
+        </div>
+    </section>
+
     <!-- Footer -->
     <footer id="contact" class="bg-brand-brown text-white py-16">
         <div class="max-w-7xl mx-auto px-6">
@@ -534,6 +575,7 @@
             <!-- Copyright -->
             <div class="text-center text-gray-500 text-sm border-t border-white/20 pt-8">
                 <p>&copy; COBONA. Wszystkie prawa zastrzezone.</p>
+                <p class="mt-2"><a href="prywatnosc/" class="text-white/70 hover:text-white underline">Jak dbam o Twoje dane</a></p>
             </div>
         </div>
     </footer>
@@ -633,6 +675,37 @@
             document.getElementById('menuAdvent').classList.remove('hidden');
             document.getElementById('navAdvent').classList.remove('hidden');
         }
+    </script>
+    <!-- Zapis na newsletter: wysyła formularz do MailerLite (grupa „Newsletter”) -->
+    <script>
+        document.getElementById('newsletterForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const form = e.target;
+            const button = form.querySelector('button[type="submit"]');
+            const error = document.getElementById('newsletterError');
+            const thanks = document.getElementById('newsletterThanks');
+            error.classList.add('hidden');
+            button.disabled = true;
+            button.textContent = 'Zapisuję…';
+            let message = 'Coś nie zadziałało. Spróbuj jeszcze raz za chwilę albo napisz do mnie: ' + ['agnieszka', 'cobona.org'].join('@');
+            try {
+                const response = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+                const result = await response.json();
+                if (result.success) {
+                    form.classList.add('hidden');
+                    thanks.classList.remove('hidden');
+                    thanks.focus();
+                    return;
+                }
+                if (result.errors && result.errors.fields && result.errors.fields.email) {
+                    message = 'Sprawdź, proszę, adres e-mail. Wygląda na to, że jest w nim błąd.';
+                }
+            } catch (err) { /* brak internetu lub MailerLite nie odpowiada */ }
+            button.disabled = false;
+            button.textContent = 'Zapisz się';
+            error.textContent = message;
+            error.classList.remove('hidden');
+        });
     </script>
 </body>
 </html>
